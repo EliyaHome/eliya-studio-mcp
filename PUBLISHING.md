@@ -9,7 +9,7 @@ The listings link to `https://github.com/EliyaHome/eliya-studio-mcp`, so it must
 ```bash
 gh repo create EliyaHome/eliya-studio-mcp --public --source . --push \
   --description "Dana by ELIYA: ask ELIYA's AI data scientist about your marketing mix model from Claude, ChatGPT, Cursor or any MCP client." \
-  --homepage "https://eliya.io/docs" --disable-wiki
+  --homepage "https://docs.eliya.io/mcp" --disable-wiki
 gh repo edit EliyaHome/eliya-studio-mcp --enable-issues=false --enable-projects=false \
   --add-topic mcp,mcp-server,model-context-protocol,remote-mcp-server,marketing-mix-modeling,mmm,marketing-analytics,claude,chatgpt
 ```
@@ -47,7 +47,8 @@ Submitted at [claude.ai/directory/manage](https://claude.ai/directory/manage) â†
 (any paid Claude plan; your organization's admin settings). Anthropic reviews it; the MCP Registry does not feed it.
 The portal reads the tools straight from the live server, so deploy any tool-text change before submitting.
 
-Before you start: the documentation and privacy links open, and the support address is answered.
+Before you start: the documentation and privacy links open (`https://docs.eliya.io/mcp` must be live), and the support
+address is answered.
 
 ### Portal answers, step by step
 
@@ -63,7 +64,7 @@ fill in.
   attribution, ROAS, budget allocation, forecasts and what-if scenarios.`
 - Description (2,000 max): the text under [Listing description](#listing-description).
 - Categories (1 to 5): the portal's closest matches to Analytics / Data and Marketing.
-- Documentation URL: `https://eliya.io/docs`
+- Documentation URL: `https://docs.eliya.io/mcp`
 - Privacy policy URL: `https://eliya.io/privacy-policy`
 - Support contact: `contact@eliya.io`
 - Icon: [`assets/icon.png`](assets/icon.png) (512 Ã— 512)

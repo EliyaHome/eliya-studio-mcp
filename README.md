@@ -14,7 +14,7 @@
   <a href="#sign-in-and-security"><img alt="Auth: OAuth 2.1 with PKCE" src="https://img.shields.io/badge/Auth-OAuth_2.1_%2B_PKCE-6E4FA0?style=flat-square"></a>
   <a href="tools.json"><img alt="14 tools" src="https://img.shields.io/badge/Tools-14-6E4FA0?style=flat-square"></a>
   <a href="CHANGELOG.md"><img alt="Version 1.8.3" src="https://img.shields.io/badge/Version-1.8.3-6E4FA0?style=flat-square"></a>
-  <a href="https://eliya.io/docs"><img alt="Docs" src="https://img.shields.io/badge/Docs-eliya.io%2Fdocs-6E4FA0?style=flat-square"></a>
+  <a href="https://docs.eliya.io/mcp"><img alt="Docs" src="https://img.shields.io/badge/Docs-docs.eliya.io%2Fmcp-6E4FA0?style=flat-square"></a>
 </p>
 
 <p align="center">
@@ -77,9 +77,15 @@ Then run `/mcp` in Claude Code and choose **eliya-studio** to sign in.
 </details>
 
 <details>
-<summary><b>ChatGPT</b></summary>
+<summary><b>ChatGPT</b> (web; Business, Enterprise and Edu)</summary>
 
-Settings → Connectors → turn on **Developer mode** → add a connector with `https://mcp.eliya.io/mcp` → sign in.
+**Plugins** → **+** → **Add custom MCP server** → name it ELIYA Studio, paste `https://mcp.eliya.io/mcp` under
+**Connection**, authentication **OAuth** → tick **I understand and want to continue** → **Create as a plugin** →
+install it and sign in. In a chat, type **@** and pick ELIYA Studio.
+
+On ChatGPT Pro, custom MCP servers can only read and fetch. If your ChatGPT still shows the older **Developer mode**
+under Settings → Connectors, turn it on and add a connector with the same URL. Step by step:
+[docs.eliya.io/mcp](https://docs.eliya.io/mcp#chatgpt).
 </details>
 
 <details>
@@ -248,7 +254,7 @@ ELIYA runs the server; its source is not public. This repository holds the publi
 
 ## Support
 
-- Documentation: [eliya.io/docs](https://eliya.io/docs)
+- Documentation: [docs.eliya.io/mcp](https://docs.eliya.io/mcp)
 - Questions: [contact@eliya.io](mailto:contact@eliya.io) or [eliya.io/contact](https://eliya.io/contact)
 - Privacy: [privacy@eliya.io](mailto:privacy@eliya.io)
 
