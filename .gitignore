@@ -1,0 +1,5 @@
+# Registry signing keys and publisher tokens never go in git
+*.pem
+*.key
+.mcpregistry_*
+.DS_Store
