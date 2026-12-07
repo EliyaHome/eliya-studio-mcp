@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.eliya/studio",
   "title": "Dana by ELIYA",
-  "description": "Ask Dana by ELIYA about your marketing mix model: attribution, ROAS, budgets and forecasts.",
-  "version": "1.8.1",
+  "description": "Ask Dana, ELIYA's AI data scientist, about your marketing mix: ROAS, budgets and forecasts.",
+  "version": "1.8.2",
   "websiteUrl": "https://github.com/EliyaHome/eliya-studio-mcp",
   "repository": {
     "url": "https://github.com/EliyaHome/eliya-studio-mcp",

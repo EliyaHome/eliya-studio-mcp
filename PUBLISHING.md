@@ -29,11 +29,87 @@ characters.
 
 ## 2. Claude connectors directory (Anthropic)
 
-Submitted through Anthropic's own form and reviewed by them; the MCP Registry does not feed it. Have ready:
+Submitted at [claude.ai/directory/manage](https://claude.ai/directory/manage) → **Submit new** → **MCP connector**
+(any paid Claude plan; your organization's admin settings). Anthropic reviews it; the MCP Registry does not feed it.
+The portal reads the tools straight from the live server, so deploy any tool-text change before submitting.
 
-- The server URL `https://mcp.eliya.io/mcp` and this repository as the documentation link.
-- The privacy policy link and a support contact (see the README).
-- A reviewer account: a Studio login with sample data and some credits, so the reviewer can try every tool.
-- Tool descriptions that say what each tool does rather than telling the assistant how to behave, a title on every
-  tool, and the read-only / destructive annotations.
-- After listing, any material change to tool descriptions has to be reported to Anthropic.
+Before you start: this repository is public (it is the documentation link), the privacy link opens, and the support
+address is answered.
+
+### Portal answers, step by step
+
+**1. Connection.** `https://mcp.eliya.io/mcp`. Everyone uses the same URL.
+
+**2. Tools.** Synced from the server: 14 tools, each with a title and read-only / destructive annotations. Nothing to
+fill in.
+
+**3. Listing.**
+
+- Server name: `Dana by ELIYA`
+- One-liner (200 max): `Ask Dana, ELIYA's AI data scientist, about your marketing mix model in ELIYA Studio: channel
+  attribution, ROAS, budget allocation, forecasts and what-if scenarios.`
+- Description (2,000 max): the text under [Listing description](#listing-description).
+- Categories (1 to 5): the portal's closest matches to Analytics / Data and Marketing.
+- Documentation URL: `https://github.com/EliyaHome/eliya-studio-mcp`
+- Privacy policy URL: `https://github.com/EliyaHome/eliya-studio-mcp/blob/main/PRIVACY.md`
+- Support contact: `contact@eliya.io`
+- Icon: [`assets/icon.png`](assets/icon.png) (512 × 512)
+- URL slug: `eliya-studio`. It can't be changed after publishing.
+
+**4. Use cases.**
+
+- Primary use cases: (1) understand marketing performance: which channels drive revenue, ROAS and marginal ROAS, why
+  revenue changed; (2) plan budgets: the budget a revenue target needs, the best split of a budget, forecasts and
+  what-if scenarios; (3) work with Studio content from Claude: find and read files, past chats and data sources, make
+  PDF reports, share them with colleagues, and keep dashboards up to date.
+- Before connecting: an ELIYA Studio account. Analyses by Dana use Studio credits.
+- Reads or writes: both.
+
+**5. Company.** ELIYA GmbH, `https://eliya.io`, plus the person who answers review emails.
+
+**6. Authentication.** Required. OAuth (2.1 with PKCE and dynamic client registration), so there is no client id or
+secret to enter.
+
+**7. Data handling.** Our own API (ELIYA Studio). No personal health data. No sponsored content.
+
+**8. Test & launch.** Confirm every tool was run in Claude as a custom connector. No credentials go in the portal.
+
+**9. Compliance.** Seven acknowledgments. The connector moves no money: Studio credits are spent only on Dana's
+analyses, and buying credits or changing plans happens in Studio. It never asks for the conversation history; audit
+entries never hold message text.
+
+**10. Review and submit.**
+
+If Anthropic escalates the listing to Verified review, a reviewer emails for test access: a Studio login with sample
+data and some credits, so every tool can be tried. After listing, report any material change to the tool descriptions
+to Anthropic.
+
+### Listing description
+
+```text
+Dana by ELIYA connects Claude to your ELIYA Studio account. Dana is ELIYA's AI data scientist: it answers questions from your organization's marketing mix model (MMM) in Studio.
+
+Ask in plain language about:
+- Attribution: which channels drove revenue, and why revenue changed
+- Return: ROAS and marginal ROAS per channel, saturation and carryover
+- Budgets: the budget needed for a revenue target, and the best split of a given budget
+- Forecasts and what-if scenarios, such as moving 20% of Meta spend to Google
+- Model diagnostics and the weekly data behind them
+
+Charts come back as tables with the exact numbers behind each one, so Claude can redraw them without estimating.
+
+The connector also works with the rest of your Studio: search and read knowledge-base files, past chats, connected data sources, saved workflows, personas and dashboards; turn a chat into the same PDF report Studio makes; email a report to members of your own organization; upload a file; sync a data source; pin charts to a dashboard; and manage saved workflows and personas.
+
+Before you connect: you need an ELIYA Studio account. Analyses by Dana use your Studio credits, exactly as in Studio. Searching, reading, PDF reports, sharing and the other tools are free.
+
+You sign in with your Studio login (OAuth), and the connector sees only what your Studio account can see. Every tool is marked read-only or write, and destructive where a change can't be undone, so Claude can ask you first. Sharing a report always shows its title and recipients before anything is sent.
+```
+
+### Example prompts
+
+- Which channels drove our revenue last quarter, and where is spend saturating?
+- What budget do we need next quarter to reach a revenue of 2 million, and how should we split it?
+- What happens to revenue if we move 20% of Meta spend to Google?
+- Find the Q3 media plan in my knowledge base and summarise it.
+- Make a PDF of my budget optimisation chat and send it to Anna on my team.
+- Pin the ROAS chart from that chat to my Marketing dashboard.

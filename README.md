@@ -4,12 +4,11 @@
 
 # Dana by ELIYA: ELIYA Studio MCP server
 
-Connect your ELIYA Studio account to Claude, ChatGPT, Cursor or any other MCP client. Ask about your marketing data
-in the assistant you already use: channel attribution, ROAS, budget sizing and allocation, forecasts and what-if
-scenarios from your marketing mix model, plus your knowledge base, past chats, data sources and dashboards.
-
-Answers come from **Dana by ELIYA**, ELIYA's AI data scientist and the analytics agent inside
-[ELIYA Studio](https://eliya.io).
+Dana is ELIYA's AI data scientist. This connector brings Dana and your ELIYA Studio account into Claude, ChatGPT,
+Cursor or any other MCP client, so you can ask about your marketing mix model where you already work: which channels
+drive revenue, ROAS and marginal ROAS, the budget a revenue target needs and the best way to split it, forecasts and
+what-if scenarios. Charts come back with the exact numbers behind them. The same connection reaches your knowledge
+base, past chats, data sources and dashboards in [ELIYA Studio](https://eliya.io).
 
 This repository is the public documentation and registry entry for the hosted server. ELIYA runs the server; there
 is nothing to install.
@@ -61,7 +60,7 @@ faithfully.
 | `respond_to_approval` | Passes your decision when Dana asks for approval | Changes data |
 | `stop_agent_run` | Stops a running analysis | Changes data (destructive) |
 | `upload_knowledge_base_file` | Adds a file (up to 2 MB) to your knowledge base | Changes data |
-| `sync_data_source` | Pulls the latest rows of a connected data source into Studio | Changes data |
+| `sync_data_source` | Pulls the latest rows of a connected data source into Studio (a Google Sheet syncs in the background) | Changes data |
 | `share_report` | Emails a chat's PDF report to members of your own Studio organization | Sends email; preview first, sends only with your confirmation |
 | `manage_workflow` | Creates, edits or deletes saved workflows | Changes data (destructive) |
 | `manage_persona` | Creates, edits or deletes answer styles | Changes data (destructive) |
@@ -101,9 +100,9 @@ what it needs to run:
 |---|---|
 | Your connection (email, organization, encrypted Studio session) | Until you disconnect or the sign-in expires |
 | A PDF report link (owner, chat id, download count; never the PDF or chat text) | One day |
-| An activity log (action, status, email, IP address, time; never message text, file contents, tokens or passwords) | Kept for security; no set expiry yet |
+| An activity log (action, status, email, IP address, time; never message text, file contents, tokens or passwords) | Kept for security; deleted on request |
 
-Privacy policy: [eliya.io/privacy-policy](https://eliya.io/privacy-policy)
+Full details: [PRIVACY.md](PRIVACY.md). ELIYA's privacy policy: [eliya.io/privacy-policy](https://eliya.io/privacy-policy)
 
 ## Limits
 
