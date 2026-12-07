@@ -1,6 +1,20 @@
 # Publishing checklist
 
-Two separate listings. Neither needs the server's source code.
+Three listings, plus the GitHub repository they point to. None of them needs the server's source code.
+
+## 0. GitHub repository
+
+The listings link to `https://github.com/EliyaHome/eliya-studio-mcp`, so it must be public first. From this folder:
+
+```bash
+gh repo create EliyaHome/eliya-studio-mcp --public --source . --push \
+  --description "Dana by ELIYA: ask ELIYA's AI data scientist about your marketing mix model from Claude, ChatGPT, Cursor or any MCP client." \
+  --homepage "https://eliya.io/docs" --disable-wiki
+gh repo edit EliyaHome/eliya-studio-mcp --enable-issues=false --enable-projects=false \
+  --add-topic mcp,mcp-server,model-context-protocol,remote-mcp-server,marketing-mix-modeling,mmm,marketing-analytics,claude,chatgpt
+```
+
+Support runs by email, so issues stay off. Optional: a social preview image (1280 × 640) under Settings → General.
 
 ## 1. Official MCP Registry (`registry.modelcontextprotocol.io`)
 
@@ -33,8 +47,7 @@ Submitted at [claude.ai/directory/manage](https://claude.ai/directory/manage) �
 (any paid Claude plan; your organization's admin settings). Anthropic reviews it; the MCP Registry does not feed it.
 The portal reads the tools straight from the live server, so deploy any tool-text change before submitting.
 
-Before you start: this repository is public (it is the documentation link), the privacy link opens, and the support
-address is answered.
+Before you start: the documentation and privacy links open, and the support address is answered.
 
 ### Portal answers, step by step
 
@@ -50,8 +63,8 @@ fill in.
   attribution, ROAS, budget allocation, forecasts and what-if scenarios.`
 - Description (2,000 max): the text under [Listing description](#listing-description).
 - Categories (1 to 5): the portal's closest matches to Analytics / Data and Marketing.
-- Documentation URL: `https://github.com/EliyaHome/eliya-studio-mcp`
-- Privacy policy URL: `https://github.com/EliyaHome/eliya-studio-mcp/blob/main/PRIVACY.md`
+- Documentation URL: `https://eliya.io/docs`
+- Privacy policy URL: `https://eliya.io/privacy-policy`
 - Support contact: `contact@eliya.io`
 - Icon: [`assets/icon.png`](assets/icon.png) (512 × 512)
 - URL slug: `eliya-studio`. It can't be changed after publishing.
@@ -65,7 +78,7 @@ fill in.
 - Before connecting: an ELIYA Studio account. Analyses by Dana use Studio credits.
 - Reads or writes: both.
 
-**5. Company.** ELIYA GmbH, `https://eliya.io`, plus the person who answers review emails.
+**5. Company.** Eliya GmbH, `https://eliya.io`, plus the person who answers review emails.
 
 **6. Authentication.** Required. OAuth (2.1 with PKCE and dynamic client registration), so there is no client id or
 secret to enter.
@@ -113,3 +126,21 @@ You sign in with your Studio login (OAuth), and the connector sees only what you
 - Find the Q3 media plan in my knowledge base and summarise it.
 - Make a PDF of my budget optimisation chat and send it to Anna on my team.
 - Pin the ROAS chart from that chat to my Marketing dashboard.
+
+## 3. MCP.directory (`mcp.directory`)
+
+[Submit a Server](https://mcp.directory/submit) takes the GitHub repository and reads its name, description, stars,
+language, license and README from GitHub. The server's source is private, so the tools come from the README's tool
+table and [`tools.json`](tools.json).
+
+| Field | Answer |
+|---|---|
+| GitHub Repository URL | `https://github.com/EliyaHome/eliya-studio-mcp` |
+| npm package | Leave empty: a hosted remote server, nothing to install |
+| PyPI package | Leave empty |
+| Short description (100 max) | `Ask Dana, ELIYA's AI data scientist, about your marketing mix: ROAS, budgets and forecasts.` (91) |
+| Email | An `@eliya.io` address that is answered, such as `contact@eliya.io` |
+
+Directories that import from the official MCP Registry pick up `io.eliya/studio` once it is published there (section 1);
+claim that listing with the same address.
+

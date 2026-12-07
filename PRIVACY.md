@@ -1,7 +1,7 @@
 # Privacy: Dana by ELIYA connector
 
 This notice covers the hosted MCP server at `https://mcp.eliya.io/mcp` (the "connector"), which links an AI assistant
-such as Claude or ChatGPT to your ELIYA Studio account. ELIYA GmbH runs the connector. ELIYA's general privacy policy
+such as Claude or ChatGPT to your ELIYA Studio account. Eliya GmbH ("ELIYA") runs the connector. ELIYA's general privacy policy
 is at [eliya.io/privacy-policy](https://eliya.io/privacy-policy).
 
 ## What the connector does
@@ -39,10 +39,11 @@ the connector checks the sign-in result and never sees a password.
 
 - Remove the connector in your assistant's settings at any time. That revokes its tokens.
 - To get a copy of what the connector stores about you, or to have it deleted, email
-  [contact@eliya.io](mailto:contact@eliya.io).
+  [privacy@eliya.io](mailto:privacy@eliya.io).
 
 ## Contact
 
-ELIYA GmbH, [contact@eliya.io](mailto:contact@eliya.io)
+Eliya GmbH, Thurgauerstrasse 101, 8152 Opfikon, Switzerland. Privacy: [privacy@eliya.io](mailto:privacy@eliya.io).
+Everything else: [contact@eliya.io](mailto:contact@eliya.io).
 
 Last updated: 7 December 2026

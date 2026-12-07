@@ -3,8 +3,8 @@
   "name": "io.eliya/studio",
   "title": "Dana by ELIYA",
   "description": "Ask Dana, ELIYA's AI data scientist, about your marketing mix: ROAS, budgets and forecasts.",
-  "version": "1.8.2",
-  "websiteUrl": "https://github.com/EliyaHome/eliya-studio-mcp",
+  "version": "1.8.3",
+  "websiteUrl": "https://eliya.io/docs",
   "repository": {
     "url": "https://github.com/EliyaHome/eliya-studio-mcp",
     "source": "github"
