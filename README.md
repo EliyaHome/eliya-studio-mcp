@@ -14,7 +14,7 @@
   <a href="#sign-in-and-security"><img alt="Auth: OAuth 2.1 with PKCE" src="https://img.shields.io/badge/Auth-OAuth_2.1_%2B_PKCE-6E4FA0?style=flat-square"></a>
   <a href="tools.json"><img alt="14 tools" src="https://img.shields.io/badge/Tools-14-6E4FA0?style=flat-square"></a>
   <a href="CHANGELOG.md"><img alt="Version 1.8.3" src="https://img.shields.io/badge/Version-1.8.3-6E4FA0?style=flat-square"></a>
-  <a href="https://docs.eliya.io/mcp"><img alt="Docs" src="https://img.shields.io/badge/Docs-docs.eliya.io%2Fmcp-6E4FA0?style=flat-square"></a>
+  <a href="https://doc.eliya.io/mcp"><img alt="Docs" src="https://img.shields.io/badge/Docs-doc.eliya.io%2Fmcp-6E4FA0?style=flat-square"></a>
 </p>
 
 <p align="center">
@@ -85,7 +85,7 @@ install it and sign in. In a chat, type **@** and pick ELIYA Studio.
 
 On ChatGPT Pro, custom MCP servers can only read and fetch. If your ChatGPT still shows the older **Developer mode**
 under Settings → Connectors, turn it on and add a connector with the same URL. Step by step:
-[docs.eliya.io/mcp](https://docs.eliya.io/mcp#chatgpt).
+[doc.eliya.io/mcp](https://doc.eliya.io/mcp#chatgpt).
 </details>
 
 <details>
@@ -254,7 +254,7 @@ ELIYA runs the server; its source is not public. This repository holds the publi
 
 ## Support
 
-- Documentation: [docs.eliya.io/mcp](https://docs.eliya.io/mcp)
+- Documentation: [doc.eliya.io/mcp](https://doc.eliya.io/mcp)
 - Questions: [contact@eliya.io](mailto:contact@eliya.io) or [eliya.io/contact](https://eliya.io/contact)
 - Privacy: [privacy@eliya.io](mailto:privacy@eliya.io)
 
