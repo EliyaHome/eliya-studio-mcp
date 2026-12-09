@@ -227,7 +227,7 @@ Dana's answers stay in Studio. The connector itself keeps only:
 |---|---|
 | Your connection: email, organization and your Studio sign-in, encrypted | Until you disconnect or the sign-in expires |
 | A PDF link's details: owner, chat and download count; never the PDF or the chat text | One day |
-| An activity log: action, outcome, email, IP address and time; never message text, file contents, tokens or passwords | Kept for security; deleted on request |
+| An activity log: action, outcome, email, IP address and time; never message text, file contents, tokens or passwords | Up to 90 days; deleted sooner on request |
 
 What your assistant receives is handled under that assistant's own terms. Details: [PRIVACY.md](PRIVACY.md) and
 ELIYA's [privacy policy](https://eliya.io/privacy-policy).
