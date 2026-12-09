@@ -19,7 +19,7 @@ Studio. The connector's database never holds that content.
 | A sign-in in progress, and its one-time authorization code | To finish signing you in | 10 minutes, 5 minutes |
 | A PDF report link: owner, chat id, download count (never the PDF or the chat text) | To serve the download | 1 day |
 | A registered assistant app: its name and redirect address | To recognise the app you connected | Until newer registrations replace it |
-| An activity log entry: action, outcome, email, IP address, time and credits spent (never message text, file contents, tokens or passwords) | Security, abuse prevention and rate limits | No automatic deletion yet; ask us and we delete your entries |
+| An activity log entry: action, outcome, email, IP address, time and credits spent (never message text, file contents, tokens or passwords) | Security, abuse prevention and rate limits | Up to 90 days; ask us and we delete your entries sooner |
 
 Short-lived working copies are held outside the database and then dropped: a finished answer from Dana for up to one
 hour, so your assistant can collect it; recent reads for up to 15 minutes; a PDF report for up to 10 minutes.
@@ -46,4 +46,4 @@ the connector checks the sign-in result and never sees a password.
 Eliya GmbH, Thurgauerstrasse 101, 8152 Opfikon, Switzerland. Privacy: [privacy@eliya.io](mailto:privacy@eliya.io).
 Everything else: [contact@eliya.io](mailto:contact@eliya.io).
 
-Last updated: 7 December 2026
+Last updated: 9 December 2026
